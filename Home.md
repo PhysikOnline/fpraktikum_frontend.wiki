@@ -1,1 +1,1 @@
-Welcome to the fpraktikum2.0 wiki!
+Welcome to the **fpraktikum 2.0** wiki!
